@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.env*
+.DS_Store
+*.pyc
+data/
+runs/
+results/
+*.csv
+*.xlsx
+*.pt
+*.npz
+*.npy
+*.parquet
+*.ipynb
+*.zip
